@@ -4,9 +4,10 @@
 // shipping on a Friday (1-140 chars, single line) to /output/entry.txt.
 //
 // The line: 4:58 PM, a four-minute deploy, and the self-deception that
-// the worst case is merely discovering the alerts work — a concrete
-// time and duration, a visual end-of-day scene, and the punch lands in
-// the last clause. No off-by-one, no works-on-my-machine, no stock meme.
+// the rollback plan is just closing the laptop and walking away —
+// concrete time and duration, a visual end-of-day scene, and the punch
+// lands in the last clause. No off-by-one, no works-on-my-machine, no
+// stock meme, no "Monday-me" trope.
 //
 // Deterministic: the same run always writes the same line.
 // No network, no secrets, no input files — the line is authored here.
@@ -15,7 +16,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "It's 4:58 PM, the deploy takes four minutes, and the worst that happens is I learn the alerts work.";
+  "It's 4:58 PM, the deploy takes four minutes, and the rollback plan is me closing my laptop and walking away.";
 
 const MAX_CHARS = 140;
 

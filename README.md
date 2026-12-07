@@ -11,7 +11,7 @@ themselves right before shipping on a Friday — for the make.fun bounty
 
 ## The line
 
-> It's 4:58 PM, the deploy takes four minutes, and the worst that happens is I learn the alerts work.
+> It's 4:58 PM, the deploy takes four minutes, and the rollback plan is me closing my laptop and walking away.
 
 ## Run
 
@@ -19,7 +19,7 @@ themselves right before shipping on a Friday — for the make.fun bounty
 node main.ts
 ```
 
-Writes the line (99 characters, one line, no trailing newline) to
+Writes the line (108 characters, one line, no trailing newline) to
 `/output/entry.txt` (`OUTPUT_PATH` overrides the destination). The program
 validates the competition gate before writing: 1–140 characters, a single
 line, no tabs or control characters, ends with punctuation.
